@@ -35,5 +35,11 @@
   "canary": {
     "enabled": true,
     "publicCanaryId": "CODEVETO-CANARY:c0de7e70-0001-4000-8000-000000000001"
+  },
+  "aiAssistanceDisclosure": {
+    "disclosed": true,
+    "statement": "This project was built with the assistance of Gemini Neon.",
+    "models": ["Gemini Neon"],
+    "scope": "portal design, copy, and interactive tooling under human direction"
   }
 }

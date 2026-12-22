@@ -52,6 +52,7 @@ const projectInput = document.getElementById("project-name");
 const authorInput = document.getElementById("author-name");
 const licenseSelect = document.getElementById("license-select");
 const sponsorInput = document.getElementById("sponsor-url");
+const aiAssistInput = document.getElementById("ai-assist-input");
 const optVibe = document.getElementById("opt-vibe");
 const optCanary = document.getElementById("opt-canary");
 const optSearchBots = document.getElementById("opt-search-bots");
@@ -80,6 +81,7 @@ function renderOutputs() {
   const project = projectInput.value.trim() || "my-human-project";
   const author = authorInput.value.trim() || "Copyright Holder";
   const sponsorUrl = sponsorInput.value.trim();
+  const aiAssist = aiAssistInput?.value.trim() || "";
   const blocked = getBlockedCrawlers();
 
   const policy = {
@@ -106,7 +108,16 @@ function renderOutputs() {
     canary: {
       enabled: optCanary.checked,
       ...(optCanary.checked ? { publicCanaryId: currentCanary } : {})
-    }
+    },
+    ...(aiAssist
+      ? {
+          aiAssistanceDisclosure: {
+            disclosed: true,
+            statement: `This project was built with the assistance of ${aiAssist}.`,
+            models: aiAssist.split(",").map((s) => s.trim()).filter(Boolean)
+          }
+        }
+      : {})
   };
 
   outPolicy.textContent = JSON.stringify(policy, null, 2);
