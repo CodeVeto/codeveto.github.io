@@ -1,0 +1,39 @@
+{
+  "spec": "codeveto/1.0",
+  "project": "CodeVeto.github.io",
+  "license": "CV-NO-TRAIN-1.0",
+  "tdmReservation": true,
+  "training": {
+    "commercial": false,
+    "nonCommercial": false,
+    "openWeightsOnly": false,
+    "requireAttribution": true,
+    "requireSponsorship": false
+  },
+  "vibeCoding": {
+    "allowZeroRetentionInference": true,
+    "forbidRetrainingOnOutputs": true
+  },
+  "crawlers": {
+    "defaultAction": "disallow",
+    "blockedUserAgents": [
+      "GPTBot",
+      "ClaudeBot",
+      "Google-Extended",
+      "CCBot",
+      "Bytespider",
+      "Meta-ExternalAgent",
+      "Applebot-Extended",
+      "Amazonbot",
+      "PerplexityBot"
+    ]
+  },
+  "attribution": {
+    "author": "CodeVeto Project",
+    "sponsorUrl": "https://github.com/CodeVeto"
+  },
+  "canary": {
+    "enabled": true,
+    "publicCanaryId": "CODEVETO-CANARY:c0de7e70-0001-4000-8000-000000000001"
+  }
+}

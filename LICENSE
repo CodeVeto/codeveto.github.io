@@ -1,0 +1,46 @@
+CodeVeto No-Train License v1.0 (CV-NO-TRAIN-1.0)
+
+Copyright (c) 2026 CodeVeto (https://github.com/CodeVeto)
+
+1. Human Grant of Rights
+Permission is hereby granted, free of charge, to any natural person or
+organization obtaining a copy of this software and associated documentation
+files (the "Work"), to deal in the Work without restriction—including the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Work—subject to the conditions in Sections 2 through 5.
+
+2. Prohibition on AI Model Training & Dataset Ingestion
+Without prior written authorization from the Copyright Holder, you may NOT
+use the Work, in whole or in part, to:
+(a) Train, pre-train, fine-tune, align (RLHF/DPO), distill, or evaluate
+    weights of any machine learning, foundation, or generative artificial
+    intelligence model ("AI Model");
+(b) Include the Work in any dataset, corpus, or benchmark distributed or
+    used for AI Model training;
+(c) Scrape, crawl, or bulk-harvest the Work for any purpose listed in
+    (a) or (b).
+
+3. Express TDM Opt-Out Reservation
+The Copyright Holder expressly reserves all rights under Article 4(3) of EU
+Directive (EU) 2019/790 (DSM Directive) and any equivalent global Text and
+Data Mining (TDM) reservation statutes. Automated crawlers and AI data
+pipelines must honor this reservation alongside any accompanying
+`ai-policy.json`, `robots.txt`, or `tdmrep.json` files.
+
+4. Permitted Ephemeral Coding Assistance ("Vibe Coding" Clause)
+Notwithstanding Section 2, a developer may provide portions of the Work as
+transient prompt context to a paid or self-hosted AI coding assistant solely
+for interactive software development, provided that:
+(a) The AI provider contractually guarantees Zero Data Retention (ZDR) and
+    no training on prompt inputs or model outputs; and
+(b) Any outputs derived from the Work remain subject to Section 2 and may
+    NOT be retained or used to train future versions of any AI Model.
+
+5. Attribution & Warranty Disclaimer
+The above copyright notice, this license text, and any accompanying
+`ai-policy.json` or provenance notices shall be included in all copies or
+substantial portions of the Work.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.

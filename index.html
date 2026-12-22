@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="noai, noimageai">
+  <title>CodeVeto — Protect Human Code from Unauthorized AI Training</title>
+  <meta name="description" content="Human-first Fair-AI licenses, machine-readable crawler opt-outs, and verifiable code fingerprinting skills.">
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="alternate icon" type="image/png" href="./assets/icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="CodeVeto Home">
+        <img src="./assets/icon.svg" alt="" width="36" height="36" class="brand-icon">
+        <span class="brand-name">Code<span class="accent">Veto</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#licenses">Licenses</a>
+        <a href="#examples">De-Claude</a>
+        <a href="#generator">Policy Generator</a>
+        <a href="#skills">Skills &amp; Fingerprints</a>
+        <a href="#crawlers">Crawlers</a>
+        <a class="nav-cta" href="https://github.com/CodeVeto/codeveto" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Human-First Licensing &amp; AI Opt-Out Toolkit</p>
+          <h1>Your code is for <span class="accent">humans</span>—not unauthorized commercial AI training.</h1>
+          <p class="lead">
+            <strong>CodeVeto</strong> combines a modular series of Fair-AI licenses, machine-readable crawler rules
+            (<code>ai-policy.json</code>, <code>robots.txt</code>, W3C <code>tdmrep.json</code>), and agent skills for
+            verifiable code fingerprinting—while still allowing zero-retention vibe coding.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#generator">Generate Your Policy</a>
+            <a class="btn btn-secondary" href="#licenses">Compare Licenses</a>
+          </div>
+          <div class="quickstart-box" aria-label="Quick start command">
+            <code>node codeveto/cli/codeveto.mjs init --license CV-NO-TRAIN-1.0 --web</code>
+            <button type="button" class="btn-copy" data-copy="node codeveto/cli/codeveto.mjs init --license CV-NO-TRAIN-1.0 --web">Copy</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="emblem-card">
+            <img src="./assets/icon.svg" alt="CodeVeto Shield Emblem" width="220" height="220">
+            <div class="emblem-badges">
+              <span class="pill">EU TDM Art. 4(3)</span>
+              <span class="pill">Vibe-Coding Safe</span>
+              <span class="pill">Canary Verified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Layer Defense -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Three-Layer Protection</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-num">01</div>
+            <h3>Fair-AI "X" Licenses</h3>
+            <p>
+              Choose from strict No-Train, Copyleft Open-AI, Attribution &amp; Funding, Non-Commercial AI, or attach a
+              modular <code>CV-RIDER-1.0</code> addendum to MIT/Apache/GPL.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-num">02</div>
+            <h3>Machine-Readable Rules</h3>
+            <p>
+              Publish <code>ai-policy.json</code>, <code>robots.txt</code>, and W3C <code>tdmrep.json</code> backed by a
+              versioned blocklist of AI training crawlers and commercial scrapers.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-num">03</div>
+            <h3>Fingerprinting &amp; Audit Skills</h3>
+            <p>
+              Use reusable agent skills to inject non-breaking canaries and structural sentinels, then audit newly
+              released models for unauthorized memorization.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- License Matrix -->
+    <section id="licenses" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">CodeVeto License Matrix</h2>
+        <p class="section-sub">
+          All CodeVeto licenses keep software free for human developers and explicitly permit ephemeral
+          <strong>zero-retention vibe coding</strong> (with outputs forbidden from training future model versions).
+        </p>
+
+        <div tabindex="0" role="region" aria-labelledby="license-table-caption" class="table-wrapper">
+          <table class="license-table">
+            <caption id="license-table-caption" class="sr-only">Comparison of CodeVeto License Tiers</caption>
+            <thead>
+              <tr>
+                <th scope="col">License ID</th>
+                <th scope="col">Commercial AI</th>
+                <th scope="col">Open-Weight AI</th>
+                <th scope="col">Vibe Coding (ZDR)</th>
+                <th scope="col">Core Condition</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><code>CV-NO-TRAIN-1.0</code></th>
+                <td><span class="tag tag-no">Forbidden</span></td>
+                <td><span class="tag tag-no">Forbidden</span></td>
+                <td><span class="tag tag-yes">Permitted</span></td>
+                <td>No AI training, fine-tuning, or distillation of any kind.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>CV-OPEN-AI-1.0</code></th>
+                <td><span class="tag tag-cond">Conditional</span></td>
+                <td><span class="tag tag-yes">Permitted</span></td>
+                <td><span class="tag tag-yes">Permitted</span></td>
+                <td>Copyleft: resulting model weights &amp; dataset disclosure must be open.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>CV-ATTR-FUND-1.0</code></th>
+                <td><span class="tag tag-cond">Conditional</span></td>
+                <td><span class="tag tag-cond">Conditional</span></td>
+                <td><span class="tag tag-yes">Permitted</span></td>
+                <td>Requires public special thanks, disclosure &amp; active sponsorship/donation.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>CV-NC-AI-1.0</code></th>
+                <td><span class="tag tag-no">Forbidden</span></td>
+                <td><span class="tag tag-cond">Non-Commercial</span></td>
+                <td><span class="tag tag-yes">Permitted</span></td>
+                <td>Academic and non-profit AI research only; commercial models excluded.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>CV-RIDER-1.0</code></th>
+                <td><span class="tag tag-cond">Configurable</span></td>
+                <td><span class="tag tag-cond">Configurable</span></td>
+                <td><span class="tag tag-yes">Permitted</span></td>
+                <td>Modular TDM opt-out rider paired with MIT, Apache-2.0, BSD, or GPL.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study: De-Claude (Dec 2026) -->
+    <section id="examples" class="section">
+      <div class="container">
+        <div class="spotlight-card">
+          <div class="spotlight-copy">
+            <p class="eyebrow">Real-World Example &middot; December 2026</p>
+            <h2 class="section-title">The <code>de-claude</code> Profile: Human Accountability, Not Anti-AI</h2>
+            <p class="section-sub">
+              Inspired by the <strong>December 2026 "Declaude" boycott &amp; backlash</strong>, this targeted profile
+              demonstrates why CodeVeto exists: the problem is <strong>not</strong> AI itself or "AI decisions"—it is
+              unilateral policies dictated by corporate leadership who ingest open-source resources without
+              <strong>disclosure</strong>, <strong>prior authorization</strong>, or reciprocal responsibility.
+            </p>
+            <ul class="spotlight-list">
+              <li>Requires transparent dataset disclosure, authorization, and sponsorship (<code>CV-ATTR-FUND-1.0</code>).</li>
+              <li>Blocks targeted training crawlers (<code>ClaudeBot</code>, <code>Claude-Web</code>, <code>anthropic-ai</code>, <code>CCBot</code>).</li>
+              <li>Still permits individual developers to use zero-retention coding tools without feeding future models.</li>
+            </ul>
+            <div class="hero-actions">
+              <button type="button" id="apply-declaude-btn" class="btn btn-primary">Load <code>de-claude</code> in Generator</button>
+              <a class="btn btn-secondary" href="https://github.com/CodeVeto/codeveto/tree/main/examples/de-claude" target="_blank" rel="noopener noreferrer">View Example Files</a>
+            </div>
+          </div>
+          <div class="spotlight-cli">
+            <div class="code-toolbar">
+              <span>CLI Quick Start</span>
+              <button type="button" class="btn-copy" data-copy="node codeveto/cli/codeveto.mjs init --profile de-claude --web">Copy</button>
+            </div>
+            <pre><code># Apply the de-claude profile to your repo
+node codeveto/cli/codeveto.mjs init \
+  --profile de-claude \
+  --web
+
+# Or generate only the targeted robots.txt
+node codeveto/cli/codeveto.mjs robots \
+  --profile de-claude</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Generator -->
+    <section id="generator" class="section">
+      <div class="container">
+        <h2 class="section-title">Interactive Policy &amp; <code>robots.txt</code> Generator</h2>
+        <p class="section-sub">
+          Configure your repository rules below and copy or download ready-to-commit files.
+        </p>
+
+        <div class="generator-layout">
+          <form id="policy-form" class="generator-controls" autocomplete="off">
+            <div class="field">
+              <label for="profile-select">Preset Profile</label>
+              <select id="profile-select">
+                <option value="default" selected>All AI Crawlers (Default)</option>
+                <option value="de-claude">de-claude (Dec 2026 Accountability Profile)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="project-name">Project / Repo Name</label>
+              <input id="project-name" type="text" value="my-human-project" placeholder="my-repo">
+            </div>
+
+            <div class="field">
+              <label for="author-name">Author / Organization</label>
+              <input id="author-name" type="text" value="Jane Doe" placeholder="Your Name or Org">
+            </div>
+
+            <div class="field">
+              <label for="license-select">CodeVeto License Tier</label>
+              <select id="license-select">
+                <option value="CV-NO-TRAIN-1.0" selected>CV-NO-TRAIN-1.0 (Strict No-Train)</option>
+                <option value="CV-OPEN-AI-1.0">CV-OPEN-AI-1.0 (Open-Weights Copyleft)</option>
+                <option value="CV-ATTR-FUND-1.0">CV-ATTR-FUND-1.0 (Attribution &amp; Sponsorship)</option>
+                <option value="CV-NC-AI-1.0">CV-NC-AI-1.0 (Non-Commercial Research Only)</option>
+                <option value="CV-RIDER-1.0">CV-RIDER-1.0 (MIT/Apache/GPL Addendum)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="sponsor-url">Sponsorship / Licensing URL</label>
+              <input id="sponsor-url" type="url" value="https://github.com/sponsors/your-handle" placeholder="https://github.com/sponsors/...">
+            </div>
+
+            <fieldset class="checkbox-group">
+              <legend>Options</legend>
+              <label class="check-row">
+                <input id="opt-vibe" type="checkbox" checked>
+                <span>Allow zero-retention "vibe coding" (forbid retraining on outputs)</span>
+              </label>
+              <label class="check-row">
+                <input id="opt-canary" type="checkbox" checked>
+                <span>Include public CodeVeto Canary UUID</span>
+              </label>
+              <label class="check-row">
+                <input id="opt-search-bots" type="checkbox">
+                <span>Also block AI Search bots (<code>OAI-SearchBot</code>, <code>PerplexityBot</code>)</span>
+              </label>
+            </fieldset>
+
+            <button type="button" id="regen-canary" class="btn btn-secondary">Regenerate Canary UUID</button>
+          </form>
+
+          <div class="generator-output">
+            <div class="tabs" id="output-tabs">
+              <div class="tablist" role="tablist" aria-label="Generated CodeVeto files">
+                <button type="button" role="tab" id="tab-policy" aria-selected="true">ai-policy.json</button>
+                <button type="button" role="tab" id="tab-robots" aria-selected="false">robots.txt</button>
+                <button type="button" role="tab" id="tab-tdm" aria-selected="false">tdmrep.json</button>
+              </div>
+
+              <div role="tabpanel" aria-labelledby="tab-policy" tabindex="0">
+                <div class="tab-panel-body">
+                  <div class="code-toolbar">
+                    <span>ai-policy.json</span>
+                    <div class="toolbar-actions">
+                      <button type="button" class="btn-copy" data-target="out-policy">Copy</button>
+                      <button type="button" class="btn-download" data-target="out-policy" data-filename="ai-policy.json">Download</button>
+                    </div>
+                  </div>
+                  <pre><code id="out-policy"></code></pre>
+                </div>
+              </div>
+
+              <div role="tabpanel" aria-labelledby="tab-robots" hidden="until-found">
+                <div class="tab-panel-body">
+                  <div class="code-toolbar">
+                    <span>robots.txt</span>
+                    <div class="toolbar-actions">
+                      <button type="button" class="btn-copy" data-target="out-robots">Copy</button>
+                      <button type="button" class="btn-download" data-target="out-robots" data-filename="robots.txt">Download</button>
+                    </div>
+                  </div>
+                  <pre><code id="out-robots"></code></pre>
+                </div>
+              </div>
+
+              <div role="tabpanel" aria-labelledby="tab-tdm" hidden="until-found">
+                <div class="tab-panel-body">
+                  <div class="code-toolbar">
+                    <span>.well-known/tdmrep.json</span>
+                    <div class="toolbar-actions">
+                      <button type="button" class="btn-copy" data-target="out-tdm">Copy</button>
+                      <button type="button" class="btn-download" data-target="out-tdm" data-filename="tdmrep.json">Download</button>
+                    </div>
+                  </div>
+                  <pre><code id="out-tdm"></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agent Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Modular Agent Skills</h2>
+        <p class="section-sub">
+          Drop these skills from <code>codeveto/skills/</code> into any agentic coding assistant to automate protection and auditing.
+        </p>
+        <div class="cards-grid">
+          <article class="card">
+            <h3><code>codeveto-init</code></h3>
+            <p>Walks through license selection and generates <code>ai-policy.json</code>, <code>AI_POLICY.md</code>, <code>robots.txt</code>, and <code>tdmrep.json</code> safely.</p>
+          </article>
+          <article class="card">
+            <h3><code>codeveto-fingerprint</code></h3>
+            <p>Embeds non-breaking public canaries plus subtle test-fixture and diagnostic-code sentinels, storing a private verification manifest.</p>
+          </article>
+          <article class="card">
+            <h3><code>codeveto-audit</code></h3>
+            <p>Builds prefix-completion probes from your private fingerprint manifest to check whether newly released LLMs memorized protected code.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Crawler Directory -->
+    <section id="crawlers" class="section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title">AI Crawler Blocklist Registry</h2>
+            <p class="section-sub">Filter known training bots, RAG search agents, and commercial dataset scrapers.</p>
+          </div>
+          <div class="field search-field">
+            <label for="crawler-search" class="sr-only">Filter crawlers</label>
+            <input id="crawler-search" type="search" placeholder="Filter by bot or company (e.g., OpenAI, CCBot)...">
+          </div>
+        </div>
+
+        <div id="crawler-list" class="crawler-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/icon.svg" alt="" width="24" height="24">
+        <span>CodeVeto Project</span>
+      </div>
+      <p class="footer-note">
+        Protected by <code>CV-NO-TRAIN-1.0</code>. Policy templates are informational and do not constitute legal advice.
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
